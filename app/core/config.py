@@ -21,7 +21,7 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str = "sqlite:///./portfolio.db"
 
-    BACKEND_CORS_ORIGINS: str = "http://localhost:5173,http://localhost:3000"
+    BACKEND_CORS_ORIGINS: str = "http://localhost:5173,http://localhost:3000, https://ui-website-pearl.vercel.app/contact"
 
     FIRST_ADMIN_EMAIL: str = "admin@example.com"
     FIRST_ADMIN_PASSWORD: str = "ChangeMe123!"
